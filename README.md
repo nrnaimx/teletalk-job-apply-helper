@@ -56,4 +56,4 @@ Laravel · PHP · MySQL · JavaScript · Chrome Extension (Manifest V3) · REST 
 
 ---
 
-Built by [Naim Rahman](https://nrnaim.com) · [GitHub @nrnaimx](https://github.com/nrnaimx)
+Made by [Naim Rahman](https://www.nrnaim.com) · [GitHub @nrnaimx](https://github.com/nrnaimx)
